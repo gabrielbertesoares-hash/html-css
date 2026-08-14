@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fluxograma: Aventura pelo Paraná</title>
+    <style>
+        :root {
+            --primary: #008751; /* Verde Paraná */
+            --secondary: #1e3d59; /* Azul d'água */
+            --accent: #ffc107; /* Ouro/Sol */
+            --bg: #f5f7fa;
+            --text: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            color: var(--secondary);
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        p.subtitle {
+            color: #666;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        /* Container do Fluxograma Horizontal */
+        .flowchart-container {
+            display: flex;
+            align-items: flex-start;
+            overflow-x: auto;
+            white-space: nowrap;
+            padding: 20px 10px;
+            width: 100%;
+            max-width: 1400px;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        /* Esconder barra de rolagem nativa para estética, mantendo a função */
+        .flowchart-container::-webkit-scrollbar {
+            height: 8px;
+        }
+        .flowchart-container::-webkit-scrollbar-thumb {
+            background: #ccc;
+            border-radius: 4px;
+        }
+
+        /* Bloco de cada Etapa */
+        .step-wrapper {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .step-card {
+            background: #fff;
+            border-top: 5px solid var(--primary);
+            border-radius: 8px;
+            padding: 20px;
+            width: 180px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            white-space: normal;
+            transition: transform 0.2s;
+        }
+
+        .step-card:hover {
+            transform: translateY(-5px);
+            border-top-color: var(--accent);
+        }
+
+        .step-number {
+            font-size: 0.85rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .step-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--secondary);
+            margin-bottom: 10px;
+        }
+
+        .step-desc {
+            font-size: 0.85rem;
+            color: #555;
+            line-height: 1.4;
+        }
+
+        /* Seta Conectora */
+        .arrow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 24px;
+            font-weight: bold;
+            padding: 0 15px;
+            flex-shrink: 0;
+        }
+
+        /* Remove a seta após o último card */
+        .step-wrapper:last-child .arrow {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Aventura pelo Paraná</h1>
+    <p class="subtitle">Uma jornada de 12 etapas cruzando o estado do Litoral ao Extremo Oeste</p>
+
+    <div class="flowchart-container">
+
+        <!-- Etapa 1 -->
+        <div class="step-wrapper">
+            <div class="step-card">
+                <div class="step-number">Etapa 01</div>
+                <div class="step-title">Ilha do Mel</div>
+                <div class="step-desc">Início no litoral com praias isoladas e trilhas históricas.</div>
+            </div>
+            <div class="arrow">➔</div>
+        </div>
+
+        <!-- Etapa 2 -->
+        <div class="step-wrapper">
+            <div class="step-card">
+                <div class="step-number">Etapa 02</div>
+                <div class="step-title">Serra do Mar</div>
+                <div class="step-desc">Descida de trem histórica em meio à Mata Atlântica.</div>
+            </div>
+            <div class="arrow">➔</div>
+        </div>
+
+        <!-- Etapa 3 -->
+        <div class="step-wrapper">
+            <div class="step-card">
+                <div class="step-number">Etapa 03</div>
+                <div class="step-title">Curitiba</div>
+                <div class="step-desc">Parada na capital ecológica e visita ao Jardim Botânico.</div>
+            </div>
+            <div class="arrow">➔</div>
+        </div>
+
+        <!-- Etapa 4 -->
+        <div class="step-wrapper">
+            <div class="step-card">
+                <div class="step-number">Etapa 04</div>
+                <div class="step-title">Lapa</div>
+                <div class="step-desc">Imersão cultural no passado dos tropeiros e casarios.</div>
+            </div>
+            <div class="arrow">➔</div>
+        </div>
+
+        <!-- Etapa 5 -->
+        <div class="step-wrapper">
+            <div class="step-card">
+                <div class="step-number">Etapa 05</div>
+                <div class="step-title">Vila Velha</div>
+                <div class="step-desc">Caminhada entre esculturas naturais de arenito milenares.</div>
+            </div>
+            <div class="arrow">➔</div>
+        </div>
+
+        <!-- Etapa 6 -->
+        <div class="step-wrapper">
+            <div class="step-card">
+                <div class="step-number">Etapa 06</div>
+                <div class="step-title">Guartelá</div>
+                <div class="step-desc">Exploração do sexto maior cânion em extensão do mundo.</div>
+            </div>
+            <div class="arrow">➔</div>
+        </div>
+
+        <!-- Etapa 7 -->
+        <div class="step-wrapper">
+            <div class="step-card">
+                <div class="step-number">Etapa 07</div>
+                <div class="step-title">Rota do Café</div>
+                <div class="step-desc">Visita às fazendas históricas do norte pioneiro.</div>
+            </div>
+            <div class="arrow">➔</div>
+        </div>
+
+        <!-- Etapa 8 -->
+        <div class="step-wrapper">
+            <div class="step-card">
+                <div class="step-number">Etapa 08</div>
+                <div class="step-title">Maringá</div>
+                <div class="step-desc">Arquitetura urbana moderna e a imensa Catedral.</div>
+            </div>
+            <div class="arrow">➔</div>
+        </div>
+
+        <!-- Etapa 9 -->
+        <div class="step-wrapper">
+            <div class="step-card">
+                <div class="step-number">Etapa 09</div>
+                <div class="step-title">Guarapuava</div>
+                <div class="step-desc">Contemplação do imponente Salto São Francisco.</div>
+            </div>
+            <div class="arrow">➔</div>
+        </div>
+
+        <!-- Etapa 10 -->
+        <div class="step-wrapper">
+            <div class="step-card">
+                <div class="step-number">Etapa 10</div>
+                <div class="step-title">Cataratas</div>
+                <div class="step-desc">Batismo nas passarelas de uma maravilha mundial.</div>
+            </div>
+            <div class="arrow">➔</div>
+        </div>
+
+        <!-- Etapa 11 -->
+        <div class="step-wrapper">
+            <div class="step-card">
+                <div class="step-number">Etapa 11</div>
+                <div class="step-title">Itaipu Binacional</div>
+                <div class="step-desc">Tour técnico pela gigante produtora de energia limpa.</div>
+            </div>
+            <div class="arrow">➔</div>
+        </div>
+
+        <!-- Etapa 12 -->
+        <div class="step-wrapper">
+            <div class="step-card">
+                <div class="step-number">Etapa 12</div>
+                <div class="step-title">3 Fronteiras</div>
+                <div class="step-desc">Fim da jornada no encontro de Brasil, Paraguai e Argentina.</div>
+            </div>
+            <div class="arrow">➔</div>
+        </div>
+
+    </div>
+
+</body>
+</html>
